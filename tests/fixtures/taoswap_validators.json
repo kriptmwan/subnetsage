@@ -1,0 +1,1412 @@
+[
+ {
+  "validator_hotkey": "5E2LP6EnZ54m3wS8s1yPvD5c3xo71kQroBw7aUVK32TKeZ5u",
+  "validator_coldkey": "5GsbTgfvgCH4xdqSkiPb7EaBBFLHjWH5vfEALhJaewSFpZX9",
+  "total_stake": "1347154.122201483",
+  "total_stake_alpha": "312775.099847177",
+  "take": 0.0,
+  "dominance": "17.6887",
+  "apr_30d": 6.104913393194845,
+  "count_delegators": 9606
+ },
+ {
+  "validator_hotkey": "5Ckaoft1B1CQ9zBV2FLVju4KPuMQzJVn7QUf3JeTvTq1uUes",
+  "validator_coldkey": "5FHxxe8ZKYaNmGcSLdG5ekxXeZDhQnk9cbpHdsJW8RunGpSs",
+  "total_stake": "1012677.227613341",
+  "total_stake_alpha": "28655.466029152",
+  "take": 17.9995422293431,
+  "dominance": "13.2969",
+  "apr_30d": 4.278433587864859,
+  "count_delegators": 900
+ },
+ {
+  "validator_hotkey": "5DXdHixxtCvoa6GHKs2Jgrdzc61882Ftx1zN2sYFQuwgL1S1",
+  "validator_coldkey": "5E9fVY1jexCNVMjd2rdBsAxeamFGEMfzHcyTn2fHgdHeYc5p",
+  "total_stake": "955655.138448137",
+  "total_stake_alpha": "127353.534921390",
+  "take": 8.99977111467155,
+  "dominance": "12.5482",
+  "apr_30d": 5.2594779521358195,
+  "count_delegators": 3271
+ },
+ {
+  "validator_hotkey": "5GKH9FPPnWSUoeeTJp19wVtd84XqFW4pyK2ijV2GsFbhTrP1",
+  "validator_coldkey": "5GcCZ2BPXBjgG88tXJCEtkbdg2hNrPbL4EFfbiVRvBZdSQDC",
+  "total_stake": "640198.426748246",
+  "total_stake_alpha": "154064.007758373",
+  "take": 8.99977111467155,
+  "dominance": "8.4061",
+  "apr_30d": 5.217115501341116,
+  "count_delegators": 14851
+ },
+ {
+  "validator_hotkey": "5HK5tp6t2S59DywmHRWPBVJeJ86T61KjurYqeooqj8sREpeN",
+  "validator_coldkey": "5Ft267wSTd22PW5DumXYpJWka1qZaKT5JKbYomnTyZNmh9f4",
+  "total_stake": "449008.886224155",
+  "total_stake_alpha": "201554.258164311",
+  "take": 8.99977111467155,
+  "dominance": "5.8957",
+  "apr_30d": 5.207822481437527,
+  "count_delegators": 8976
+ },
+ {
+  "validator_hotkey": "5GTWwu3NCbYmVFzwfrXa1sx8y4UNLR3padWfVZwjNnDmySXP",
+  "validator_coldkey": "5Dy29eeEAp7sqiUTwtQ9Hnmp2XwifYT9G7gpo5TW4oyaNA22",
+  "total_stake": "267503.309416780",
+  "total_stake_alpha": "150278.874372567",
+  "take": 0.0,
+  "dominance": "3.5124",
+  "apr_30d": 6.115473069036144,
+  "count_delegators": 526
+ },
+ {
+  "validator_hotkey": "5G3wMP3g3d775hauwmAZioYFVZYnvw6eY46wkFy8hEWD5KP3",
+  "validator_coldkey": "5EBuUXD6eXSSWVaT1NqaUQoAACUkAmEogzAfPQvDXTEQZ8Ff",
+  "total_stake": "222672.845145599",
+  "total_stake_alpha": "23167.664095889",
+  "take": 17.9995422293431,
+  "dominance": "2.9238",
+  "apr_30d": 4.8470409074127465,
+  "count_delegators": 6086
+ },
+ {
+  "validator_hotkey": "5Dd8gaRNdhm1YP7G1hcB1N842ecAUQmbLjCRLqH5ycaTGrWv",
+  "validator_coldkey": "5GBkWRazB6zjyKg8GtkDr347Vndkq8pWock2XQP1NMEn1jo5",
+  "total_stake": "207570.372974994",
+  "total_stake_alpha": "17744.168085209",
+  "take": 0.0,
+  "dominance": "2.7255",
+  "apr_30d": 5.627286549424701,
+  "count_delegators": 144
+ },
+ {
+  "validator_hotkey": "5CAQAgXxoU3NPo1YG5VQKz4Ackh7goNx3TvPD9A6LoqA7FmJ",
+  "validator_coldkey": "5Ddeh9a2viAKBwv3L8KeAnMA7DkSUWjYjfXfKa5EUTRJZAid",
+  "total_stake": "202201.772468131",
+  "total_stake_alpha": "24910.596931102",
+  "take": 8.99977111467155,
+  "dominance": "2.6550",
+  "apr_30d": 5.303536979761317,
+  "count_delegators": 1450
+ },
+ {
+  "validator_hotkey": "5CsvRJXuR955WojnGMdok1hbhffZyB4N5ocrv82f3p5A2zVp",
+  "validator_coldkey": "5EJAqczgzCMvWcmXhKMZH4vMS5gPy8BjeuHjz5o5yN6RYzX2",
+  "total_stake": "180225.850613888",
+  "total_stake_alpha": "23170.562773848",
+  "take": 8.99977111467155,
+  "dominance": "2.3664",
+  "apr_30d": 5.544148358221431,
+  "count_delegators": 1705
+ },
+ {
+  "validator_hotkey": "5GP7c3fFazW9GXK8Up3qgu2DJBk8inu4aK9TZy3RuoSWVCMi",
+  "validator_coldkey": "5DkwfxC9mZTTCsRUt6nrnwQEWVrhsmY13SBRparj6cpAVxVY",
+  "total_stake": "171565.538035421",
+  "total_stake_alpha": "74770.236996038",
+  "take": 0.09918364232852674,
+  "dominance": "2.2527",
+  "apr_30d": 6.098166882187705,
+  "count_delegators": 1686
+ },
+ {
+  "validator_hotkey": "5Ggasr6fQqKZXuovBTT44GvhuoFpxBsXGPY3AUtFr9mWxGTV",
+  "validator_coldkey": "5DywxdtESjskgPZrDXL86qV44SpPgJuqs9X6noyJJwX9PaSD",
+  "total_stake": "156537.664681067",
+  "total_stake_alpha": "21220.373368203",
+  "take": 17.9995422293431,
+  "dominance": "2.0554",
+  "apr_30d": 4.966798811050595,
+  "count_delegators": 4168
+ },
+ {
+  "validator_hotkey": "5H9ABR2Z4hvFkZycn3DuUfWvRYUAQXXu46uHgLFaNZ1ZL9dd",
+  "validator_coldkey": "5GW9X8GyXwA3VQbNhnzb6sJmfPvKBBJwx19hJrCseverjovV",
+  "total_stake": "121838.149639474",
+  "total_stake_alpha": "1005.434996458",
+  "take": 8.99977111467155,
+  "dominance": "1.5998",
+  "apr_30d": 5.274351043884549,
+  "count_delegators": 44
+ },
+ {
+  "validator_hotkey": "5FTVrwEpjvpNeKwczFtYjs62GHKKLHLCdqCThtj2unZouKg1",
+  "validator_coldkey": "5FqACMtcegZxxopgu1g7TgyrnyD8skurr9QDPLPhxNQzsThe",
+  "total_stake": "93478.962223693",
+  "total_stake_alpha": "93478.962223693",
+  "take": 17.9995422293431,
+  "dominance": "1.2274",
+  "apr_30d": null,
+  "count_delegators": 34
+ },
+ {
+  "validator_hotkey": "5Deo9Q3SnZWNPSEPRTgapbyy6egKu2oaNSqD4RQHHJEuzD9Y",
+  "validator_coldkey": "5DqFsZZTDHee2ZFEccSMPH1WLQy54cXtARVPKkErj5VhHNxc",
+  "total_stake": "87426.665434585",
+  "total_stake_alpha": "44.037359508",
+  "take": 17.9995422293431,
+  "dominance": "1.1480",
+  "apr_30d": 4.625848411091046,
+  "count_delegators": 84
+ },
+ {
+  "validator_hotkey": "5HK1Ubcg6MBwDGW7Td4RtAvE1FNyvkHvXKfwymW9q1BCRJAK",
+  "validator_coldkey": "5EU2ZJQyZB2e6TsVmvTWZ6vszZSWyrRK9m72zNBKYBvHQuaZ",
+  "total_stake": "81694.344831577",
+  "total_stake_alpha": "29308.613005878",
+  "take": 8.99977111467155,
+  "dominance": "1.0727",
+  "apr_30d": 5.497179334216465,
+  "count_delegators": 3667
+ },
+ {
+  "validator_hotkey": "5G9hfkx9wGB1CLMT9WXkpHSAiYzjZb5o1Boyq4KAdDhjwrc5",
+  "validator_coldkey": "5Ek8i6wDRakJfJPM9wpJLYDE9G9uaqHLdARoewtTiLtbt33f",
+  "total_stake": "80983.019640380",
+  "total_stake_alpha": "24630.715813598",
+  "take": 0.9994659342336155,
+  "dominance": "1.0633",
+  "apr_30d": 6.131989842480298,
+  "count_delegators": 1627
+ },
+ {
+  "validator_hotkey": "5FtBncJvGhxjBs4aFn2pid6aur9tBUuo9QR7sHe5DkoRizzo",
+  "validator_coldkey": "5FuzgvtfbZWdKSRxyYVPAPYNaNnf9cMnpT7phL3s2T3Kkrzo",
+  "total_stake": "80340.690749522",
+  "total_stake_alpha": "19266.349262731",
+  "take": 8.99977111467155,
+  "dominance": "1.0549",
+  "apr_30d": 5.11822257046514,
+  "count_delegators": 1976
+ },
+ {
+  "validator_hotkey": "5GcAZ4SFfghRCYqhSTaeGqmgfosWfRRtSjp5T1YxpVuNHZCV",
+  "validator_coldkey": "5HK2ASHvfi5MGNQJphGGmtqYn16qH5mkNW1NSyYFebCbB9Dj",
+  "total_stake": "72270.642152353",
+  "total_stake_alpha": "767.487088342",
+  "take": 0.0,
+  "dominance": "0.9489",
+  "apr_30d": 5.814180278992539,
+  "count_delegators": 208
+ },
+ {
+  "validator_hotkey": "5G1NjW9YhXLadMWajvTkfcJy6up3yH2q1YzMXDTi6ijanChe",
+  "validator_coldkey": "5DyMLUKuc6T3QFAXKd3w6dTcxmcH1WBZ1gDrRwJAnPf7N28w",
+  "total_stake": "63793.644725361",
+  "total_stake_alpha": "2138.476198215",
+  "take": 17.9995422293431,
+  "dominance": "0.8376",
+  "apr_30d": 4.761498485901123,
+  "count_delegators": 67
+ },
+ {
+  "validator_hotkey": "5E4z3h9yVhmQyCFWNbY9BPpwhx4xFiPwq3eeqmBgVF6KULde",
+  "validator_coldkey": "5FLjGr5a1FHSSPe4Df8uVH5HBpeAkj2aJuWZR18XjFxA6pmH",
+  "total_stake": "60880.345398236",
+  "total_stake_alpha": "16037.198317731",
+  "take": 8.99977111467155,
+  "dominance": "0.7994",
+  "apr_30d": 5.627025534577661,
+  "count_delegators": 1558
+ },
+ {
+  "validator_hotkey": "5DkFEQdEwE5ZcJbv2efF4F5nRTxuEdYhLHqd2EfdR3aLM7Fn",
+  "validator_coldkey": "5CefjzR48HYVmF1cYywtKx3JxJQeqWpcnNJNzxZedqEFeNRn",
+  "total_stake": "59813.248304195",
+  "total_stake_alpha": "640.019871323",
+  "take": 8.99977111467155,
+  "dominance": "0.7854",
+  "apr_30d": 5.014378959716606,
+  "count_delegators": 394
+ },
+ {
+  "validator_hotkey": "5HbScNssaEfioJHXjcXdpyqo1AKnYjymidGF8opcF9rTFZdT",
+  "validator_coldkey": "5F4XcaiEBkE3ARx2kG29KJ8e94nFfUZQYC4c7zfticastxiD",
+  "total_stake": "54929.949067490",
+  "total_stake_alpha": "820.776991419",
+  "take": 8.99977111467155,
+  "dominance": "0.7213",
+  "apr_30d": 5.123038496544134,
+  "count_delegators": 90
+ },
+ {
+  "validator_hotkey": "5FeNwZ5oAqcJMitNqGx71vxGRWJhsdTqxFGVwPRfg8h2UZmo",
+  "validator_coldkey": "5EjfvkK5NzwDegKAub73rXDrgwUxnEuo26Dsi4mGJ6FV7jc5",
+  "total_stake": "54839.695459825",
+  "total_stake_alpha": "54839.695459825",
+  "take": 0.0,
+  "dominance": "0.7201",
+  "apr_30d": null,
+  "count_delegators": 194
+ },
+ {
+  "validator_hotkey": "5ERJLYPFSqWb7pv2NF64AnGjz5dL6DmJrsQ9WjiWy7ANrsJ8",
+  "validator_coldkey": "5Fsaw8RJ1ptAf4kikHk6d8PVHS7vEd4whjccrFKKrCZ8XFRT",
+  "total_stake": "50332.259153109",
+  "total_stake_alpha": "50332.134897832",
+  "take": 17.9995422293431,
+  "dominance": "0.6609",
+  "apr_30d": null,
+  "count_delegators": 265
+ },
+ {
+  "validator_hotkey": "5G9mJMfD12NxF3oXuTrLuCQHyQeJfMkHKHbPncDnGbTn423v",
+  "validator_coldkey": "5E523N6QEs59Bx8zhCjfkmHAmdeL9E8FZG4cs4MawocyMHHc",
+  "total_stake": "44671.973015612",
+  "total_stake_alpha": "7.586720540",
+  "take": 17.9995422293431,
+  "dominance": "0.5866",
+  "apr_30d": 4.516026589868339,
+  "count_delegators": 5
+ },
+ {
+  "validator_hotkey": "5Fy3MjrdKRvUWSuJa4Yd5dmBYunzKNmXnLcvP22NfaTvhQCY",
+  "validator_coldkey": "5HHS55o12rsvH5cKdAYzFW1bsPiQPPctcC8pcJLBHZbZnpHV",
+  "total_stake": "39876.697626510",
+  "total_stake_alpha": "2627.249363398",
+  "take": 17.9995422293431,
+  "dominance": "0.5236",
+  "apr_30d": 3.2127720561506883,
+  "count_delegators": 1065
+ },
+ {
+  "validator_hotkey": "5CS3g6nVJM6ouns8n9buN9CzFf2C1YDHVcVGRcxoirKs2xbV",
+  "validator_coldkey": "5FRYKhbmfXPDoHdUUDMx27E3HuMvAzwjzFMMq3rNurUhAyS9",
+  "total_stake": "36291.750513699",
+  "total_stake_alpha": "36291.750513699",
+  "take": 17.9995422293431,
+  "dominance": "0.4765",
+  "apr_30d": null,
+  "count_delegators": 59
+ },
+ {
+  "validator_hotkey": "5CszMVts9ueMUSKdAwLFSLT7u4oyxN7fUBpo8Z3ETw1ggMUV",
+  "validator_coldkey": "5CqsgERpW6dJn4AtTkfckcUd7Ab6JNVa2Hb2MhyjApYVXMUV",
+  "total_stake": "31818.275928524",
+  "total_stake_alpha": "12603.543871498",
+  "take": 5.999847409781033,
+  "dominance": "0.4178",
+  "apr_30d": 5.484193728125719,
+  "count_delegators": 520
+ },
+ {
+  "validator_hotkey": "5D4gEn5S422dTGR5NJJKZ93FNV6hDmfwDPfxFNgcoVnUkZ4f",
+  "validator_coldkey": "5CcjmmxpBbUGKTSLGWvU7T31EepFt4DBv64iZePE6bUZukaS",
+  "total_stake": "31167.887949306",
+  "total_stake_alpha": "2271.430333036",
+  "take": 0.0,
+  "dominance": "0.4092",
+  "apr_30d": 5.837427613402743,
+  "count_delegators": 493
+ },
+ {
+  "validator_hotkey": "5Fq5v71D4LX8Db1xsmRSy6udQThcZ8sFDqxQFwnUZ1BuqY5A",
+  "validator_coldkey": "5FTxn37JFkQn2c9jAY1SkdtqUHKACsV9ZjmCBnBaYcUktaBo",
+  "total_stake": "27900.466811022",
+  "total_stake_alpha": "986.827526334",
+  "take": 7.998779278248263,
+  "dominance": "0.3663",
+  "apr_30d": 5.386233243612989,
+  "count_delegators": 98
+ },
+ {
+  "validator_hotkey": "5CoZxgtfhcJKX2HmkwnsN18KbaT9aih9eF3b6qVPTgAUbifj",
+  "validator_coldkey": "5HiFDVNX4ivCJFt9RvgRCtQKmAPgAXGX8BRgX3XKqfY9fFve",
+  "total_stake": "27864.136596352",
+  "total_stake_alpha": "18544.619804031",
+  "take": 4.998855573357748,
+  "dominance": "0.3659",
+  "apr_30d": 5.800505748329381,
+  "count_delegators": 761
+ },
+ {
+  "validator_hotkey": "5DvTpiniW9s3APmHRYn8FroUWyfnLtrsid5Mtn5EwMXHN2ed",
+  "validator_coldkey": "5G1KeLg1rda5kBZ9pWVnpAe3y4RwRRphcVxuY5mukLFStJhj",
+  "total_stake": "27808.632298183",
+  "total_stake_alpha": "216.930170204",
+  "take": 8.99977111467155,
+  "dominance": "0.3651",
+  "apr_30d": 5.221673676110027,
+  "count_delegators": 569
+ },
+ {
+  "validator_hotkey": "5CCf21ieTFDMkVMs9BHe2Tb6ysVDGVHqbgKjU21CURLPq32d",
+  "validator_coldkey": "5D53sX6AwAzXUB24G85Ch35hYr5rCpXjYFWpFTe4uzBb75sL",
+  "total_stake": "25703.589904770",
+  "total_stake_alpha": "25664.432498306",
+  "take": 17.9995422293431,
+  "dominance": "0.3375",
+  "apr_30d": null,
+  "count_delegators": 57
+ },
+ {
+  "validator_hotkey": "5D9mz4zcxUwAgHoYbZvL56PD2FMDrBtDzdRCd7bBBFqFUrne",
+  "validator_coldkey": "5FRXwb2qsEhqDQQKcm5m2MF26xTWwW65MHTEtKFFydypuqjG",
+  "total_stake": "23879.728153180",
+  "total_stake_alpha": "23879.457760092",
+  "take": 17.9995422293431,
+  "dominance": "0.3136",
+  "apr_30d": null,
+  "count_delegators": 2507
+ },
+ {
+  "validator_hotkey": "5DU1dvXbvjVRs5omKrbZzLNB6ZL9uNnzQrS1H8MFcSdFS7ww",
+  "validator_coldkey": "5CUZtbCkoPCLGSZNpFYkw8D4CguUGRZRZzR4spV4PXhkUPX2",
+  "total_stake": "22446.379988204",
+  "total_stake_alpha": "22402.756585320",
+  "take": 0.0,
+  "dominance": "0.2947",
+  "apr_30d": null,
+  "count_delegators": 3022
+ },
+ {
+  "validator_hotkey": "5FFM6Nvvm78GqyMratgXXvjbqZPi7SHgSQ81nyS96jBuUWgt",
+  "validator_coldkey": "5GyAMYSxde6x5hG8AHksoPHZZeum8GXk8sXisgADNn6CSi7Y",
+  "total_stake": "21881.231857892",
+  "total_stake_alpha": "732.679252119",
+  "take": 17.9995422293431,
+  "dominance": "0.2873",
+  "apr_30d": 4.450059379832086,
+  "count_delegators": 50
+ },
+ {
+  "validator_hotkey": "5HmYnmUYT6qe3yFMg1Ad8WLLqDvnwtjYakXBpDvoRW1Qqzb8",
+  "validator_coldkey": "5EfNFhH2s9hJoVuK8qkQRx8bkpNncRifhbCHBFKs6qKqknak",
+  "total_stake": "19062.448135439",
+  "total_stake_alpha": "19062.448135439",
+  "take": 17.9995422293431,
+  "dominance": "0.2503",
+  "apr_30d": null,
+  "count_delegators": 85
+ },
+ {
+  "validator_hotkey": "5HjBSeeoz52CLfvDWDkzupqrYLHz1oToDPHjdmJjc4TF68LQ",
+  "validator_coldkey": "5GEXaBzChMekERttkQ6B5dT7kaiFYpEfpEQcVhuwCnUL9dMs",
+  "total_stake": "18540.001551447",
+  "total_stake_alpha": "18540.001551447",
+  "take": 17.9995422293431,
+  "dominance": "0.2434",
+  "apr_30d": null,
+  "count_delegators": 94
+ },
+ {
+  "validator_hotkey": "5ELAvsvXL9kU9CMzkFcRiqFjw3QGVgA7MrvEfcHsicv5WvWX",
+  "validator_coldkey": "5DkBU7R4AHZPapnQgUZ5DTZk8KwsRTctF9eE6RKNgDa4XZXe",
+  "total_stake": "18175.450191994",
+  "total_stake_alpha": "18175.450191994",
+  "take": 0.0,
+  "dominance": "0.2387",
+  "apr_30d": null,
+  "count_delegators": 32
+ },
+ {
+  "validator_hotkey": "5Evgh9QTXJLxYLusVy3tcY5S6Z3GgRSNDb9AzXUchX5dco3P",
+  "validator_coldkey": "5CA6rwAytZvvyZhLYEzo79627QEV422Q8kD51DEnTaRQxm45",
+  "total_stake": "17495.931680665",
+  "total_stake_alpha": "17495.931680665",
+  "take": 17.9995422293431,
+  "dominance": "0.2297",
+  "apr_30d": null,
+  "count_delegators": 22
+ },
+ {
+  "validator_hotkey": "5EByfpgRHm7FDpJz9iLwU1khBes5tGGgRXyxno45uM4YJWs4",
+  "validator_coldkey": "5GsgGBxhV8iqWSjXei9Gb9VcYWkiW6dZSiyJo19GbRxJMKA8",
+  "total_stake": "16150.054946698",
+  "total_stake_alpha": "81.619576465",
+  "take": 17.9995422293431,
+  "dominance": "0.2121",
+  "apr_30d": 4.618388883738424,
+  "count_delegators": 9
+ },
+ {
+  "validator_hotkey": "5EZ52JMq4S7PYqzmLAggYahyDirMx3p1f1uBtLQgx6fk7kR8",
+  "validator_coldkey": "5F4mgdMEY2c2dkvC9H3AVHQ22nKJNyYdTzd8hcRQk6bBwBQX",
+  "total_stake": "14227.961031107",
+  "total_stake_alpha": "14227.961031107",
+  "take": 0.0,
+  "dominance": "0.1868",
+  "apr_30d": null,
+  "count_delegators": 90
+ },
+ {
+  "validator_hotkey": "5FnGPRV7fQSWjHo8Q3Bgrn7GzciQKJKUitv9WCwqTzZKMVZZ",
+  "validator_coldkey": "5H3Bo47DGRCgqe1eVt4DxCNi2TH4a4YkBKNZ6en7a3hHGrfC",
+  "total_stake": "13850.678333737",
+  "total_stake_alpha": "4113.147623908",
+  "take": 0.0,
+  "dominance": "0.1819",
+  "apr_30d": 5.523812317329256,
+  "count_delegators": 462
+ },
+ {
+  "validator_hotkey": "5DAoDtMxVqtMu2Nd5E7QhPEGXDMgrySvE1b3rRT5ARDhfNNK",
+  "validator_coldkey": "5EbY1SebUuz189w1G96JN4mmHnShAECA6JefCRYhSLqyYg2c",
+  "total_stake": "13382.501848002",
+  "total_stake_alpha": "13382.491848002",
+  "take": 17.9995422293431,
+  "dominance": "0.1757",
+  "apr_30d": null,
+  "count_delegators": 346
+ },
+ {
+  "validator_hotkey": "5GroGY3XJtrJipxnB9qZcig6rVw69kT8fEbGpxcqekty6gV7",
+  "validator_coldkey": "5DkzrMAJVKV7cvLBk4aZn7zVF5Y4QQ14jZapHPo3uiLTHU6z",
+  "total_stake": "13030.900336905",
+  "total_stake_alpha": "6415.896048328",
+  "take": 0.0,
+  "dominance": "0.1711",
+  "apr_30d": 5.686630098542493,
+  "count_delegators": 57
+ },
+ {
+  "validator_hotkey": "5HmBXdq8NjV6Ns97n9yVSWwiPgYoKVKfiu7jBzWYpCewZ2fY",
+  "validator_coldkey": "5EcdJLAeYoxM3Tsf5VZ3NQPenPku218gqnjSoo3iJNy4V12V",
+  "total_stake": "12866.606420712",
+  "total_stake_alpha": "12866.606420712",
+  "take": 17.9995422293431,
+  "dominance": "0.1689",
+  "apr_30d": null,
+  "count_delegators": 282
+ },
+ {
+  "validator_hotkey": "5ELREhApbCahM7FyGLM1V9WDsnnjCRmMCJTmtQD51oAEqwVh",
+  "validator_coldkey": "5EJQWShhBbbHPUSgQ5hN5zJbn4uWtDuvr1gy4xpJLhPhyuYL",
+  "total_stake": "11481.546026817",
+  "total_stake_alpha": "9843.175607661",
+  "take": 0.0,
+  "dominance": "0.1508",
+  "apr_30d": 5.627822665394392,
+  "count_delegators": 228
+ },
+ {
+  "validator_hotkey": "5G1Qj93Fy22grpiGKq6BEvqqmS2HVRs3jaEdMhq9absQzs6g",
+  "validator_coldkey": "5DAQpczEK4vzBn1waHkC4BZGqGPZ1dwPxKVsj36JDofHAw3a",
+  "total_stake": "11183.346230655",
+  "total_stake_alpha": "11170.801225573",
+  "take": 0.0,
+  "dominance": "0.1468",
+  "apr_30d": null,
+  "count_delegators": 456
+ },
+ {
+  "validator_hotkey": "5EtUYRu7sFqs9obCrN6JSNTnAAcpk98oJ27YV2EF9gC4tvzs",
+  "validator_coldkey": "5EAWZVGaFc844nmX4CZ5XEMY2bhSAG6RuBPUpjMbJvHSHqNL",
+  "total_stake": "8652.453560185",
+  "total_stake_alpha": "5019.733544984",
+  "take": 9.999237048905165,
+  "dominance": "0.1136",
+  "apr_30d": 5.0582190938770815,
+  "count_delegators": 98
+ },
+ {
+  "validator_hotkey": "5EZs9RgwoVAH7Gc1fWFpGcjSmJ9dDw8zjwgkKLgkTBUW6qXq",
+  "validator_coldkey": "5Hmm6kvhaaZRLsjsLowFbn5ZkEekF4XXsc4UoujfaCns8f5J",
+  "total_stake": "8197.823989292",
+  "total_stake_alpha": "8197.823989284",
+  "take": 17.9995422293431,
+  "dominance": "0.1076",
+  "apr_30d": null,
+  "count_delegators": 42
+ },
+ {
+  "validator_hotkey": "5DUuFhF41eCf5Yu9h17j9ogGkJhXYr8mkU8tFcUDkH16k2GU",
+  "validator_coldkey": "5FjP8fFbMb6pEHfRZyRegsmwRUMDuLFNcaBu1TerWMPEKgNh",
+  "total_stake": "7396.576687888",
+  "total_stake_alpha": "3960.448699227",
+  "take": 0.0,
+  "dominance": "0.0971",
+  "apr_30d": 5.773816759899356,
+  "count_delegators": 25
+ },
+ {
+  "validator_hotkey": "5CoeuhimLNpjegk9zDBLmp9EBEy6X44Ad6naf2dCupkWYG6y",
+  "validator_coldkey": "5HBb3F1bmDzdwQ5WTweXUvnKETTzu6aWNAH811vrLkvSdQAn",
+  "total_stake": "7307.184403430",
+  "total_stake_alpha": "7307.184403430",
+  "take": 17.9995422293431,
+  "dominance": "0.0959",
+  "apr_30d": null,
+  "count_delegators": 16
+ },
+ {
+  "validator_hotkey": "5FWB5CFZQB4FcmekEXrXtoGgjFt37HGQk27JzWKkRzqWjkg5",
+  "validator_coldkey": "5HBPFVcJxuhT6PFg93s5B5qa9GZjMQWRBWWEssZMDAMmRAvc",
+  "total_stake": "7201.515216207",
+  "total_stake_alpha": "7201.515216207",
+  "take": 17.9995422293431,
+  "dominance": "0.0946",
+  "apr_30d": null,
+  "count_delegators": 16
+ },
+ {
+  "validator_hotkey": "5H1nRfbCbDGh3t17er9Y8hwFEsXCrjBbaN6jLrnez8KpUKju",
+  "validator_coldkey": "5FHrQMjzzAhmL5zS9ys87ZrGCwG3vsVT9hXAUWZQ8SNdRqig",
+  "total_stake": "6711.899005378",
+  "total_stake_alpha": "6711.899005378",
+  "take": 17.9995422293431,
+  "dominance": "0.0881",
+  "apr_30d": null,
+  "count_delegators": 46
+ },
+ {
+  "validator_hotkey": "5ExqqyEBXLpGwqy6sSVrauozhcyAKBaMz1y5x9wAYSk7n7HP",
+  "validator_coldkey": "5D5UhUuc6cC47CXUBHyBkpDBrdeyeL6bpWGAreZgNm5WTyrg",
+  "total_stake": "6627.617676351",
+  "total_stake_alpha": "6627.617676351",
+  "take": 17.9995422293431,
+  "dominance": "0.0870",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5FFSBkNiymQWHaxc8dTmfTT7iHoz6YDexVG4xR2yLrffVR86",
+  "validator_coldkey": "5GP1VN5DcMNW5XL6cAFEzneN9fTfWMytNibZX8YMS7BgJBG6",
+  "total_stake": "6390.670042626",
+  "total_stake_alpha": "3996.931328509",
+  "take": 1.3550011444266423,
+  "dominance": "0.0839",
+  "apr_30d": 5.778042483404377,
+  "count_delegators": 150
+ },
+ {
+  "validator_hotkey": "5HjMs5JDrLH3Hknmfm1gDq7nFYAv6M7t9v3EWMctSRXJS9HC",
+  "validator_coldkey": "5HjMs5JDrLH3Hknmfm1gDq7nFYAv6M7t9v3EWMctSRXJS9HC",
+  "total_stake": "6238.569879410",
+  "total_stake_alpha": "6237.569135966",
+  "take": 17.9995422293431,
+  "dominance": "0.0819",
+  "apr_30d": null,
+  "count_delegators": 10
+ },
+ {
+  "validator_hotkey": "5FmpATtoNvMUisuqPNeanXxXDkhaDpYJShCNi4Xm4cXkwWKH",
+  "validator_coldkey": "5HVkV9DVsGut1Tmh3DdPkY1vw7FD5heUBuC24yBoGqPKqRBY",
+  "total_stake": "6154.719740680",
+  "total_stake_alpha": "6154.719740680",
+  "take": 17.9995422293431,
+  "dominance": "0.0808",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5CDCHJFpx7avbh3E9smXoK5A4uS9yP63YBAarQLTsAWBiJ52",
+  "validator_coldkey": "5FtDsK8SvZdVUM4aNMUGjpjMC1z55cqmaobYGusxv8LSTXiB",
+  "total_stake": "6074.873846566",
+  "total_stake_alpha": "0.000000000",
+  "take": 0.0,
+  "dominance": "0.0798",
+  "apr_30d": 4.492303908014965,
+  "count_delegators": 11
+ },
+ {
+  "validator_hotkey": "5E4WJ2tAZVDTRVvSFtR1jJqAX4CokgCt9JYmPzJMWDmUT3Ju",
+  "validator_coldkey": "5DA2vLrSXZxnT9G4Yrywx1Fpi4RXwMH1Ah7r8DTTWS7UZZBM",
+  "total_stake": "6044.239500473",
+  "total_stake_alpha": "6044.239500473",
+  "take": 17.9995422293431,
+  "dominance": "0.0794",
+  "apr_30d": null,
+  "count_delegators": 29
+ },
+ {
+  "validator_hotkey": "5GmvyePN9aYErXBBhBnxZKGoGk4LKZApE4NkaSzW62CYCYNA",
+  "validator_coldkey": "5GLT9wjWzyFqwsfgvNiy9xdAkaVsHPUwAHJ34hVgbW8hy7hT",
+  "total_stake": "5989.470190463",
+  "total_stake_alpha": "214.035765501",
+  "take": 8.99977111467155,
+  "dominance": "0.0786",
+  "apr_30d": 2.610097689623527,
+  "count_delegators": 263
+ },
+ {
+  "validator_hotkey": "5DXSBCCKH5ENuyHFNaAvtaMfbhEEWpjSJB4rzc4mJfsc1uvJ",
+  "validator_coldkey": "5H8SFVCxk52ag1YSC5bQw7B84NRNhAtYWAP81jEPfuJ3VL8Q",
+  "total_stake": "5914.450948202",
+  "total_stake_alpha": "5914.450948202",
+  "take": 17.9995422293431,
+  "dominance": "0.0777",
+  "apr_30d": null,
+  "count_delegators": 24
+ },
+ {
+  "validator_hotkey": "5FeKsRjZ6zYiX1VNwoDqHJKTToMbks1bstr9ah9VGaPX9DGg",
+  "validator_coldkey": "5GhATBpTFvZQJNP6eHF1z6xw78PxXGBKZ7PY9ojh1X3maWK8",
+  "total_stake": "5686.112217382",
+  "total_stake_alpha": "2013.056046284",
+  "take": 9.999237048905165,
+  "dominance": "0.0747",
+  "apr_30d": 4.858370475644431,
+  "count_delegators": 37
+ },
+ {
+  "validator_hotkey": "5F7X5UpKSr26KU3jKfpLmT8kuKtBNyHhEnfS8xtxPCqCb13p",
+  "validator_coldkey": "5F953EH5EVc9BUKYLhktAdzH1waVdgEtwyh5ygTrwCuJkwML",
+  "total_stake": "5592.824543609",
+  "total_stake_alpha": "5592.809433095",
+  "take": 17.9995422293431,
+  "dominance": "0.0734",
+  "apr_30d": null,
+  "count_delegators": 91
+ },
+ {
+  "validator_hotkey": "5DqALXRZumwGDyaJWRJ2fMzBqPxEuoqWypnexcwuYMDdohsE",
+  "validator_coldkey": "5GxxsUeYRyJSJKCuPeG1jZZiCummHJttmTNsfgDRSfxVnhGi",
+  "total_stake": "5573.271164306",
+  "total_stake_alpha": "5573.271164306",
+  "take": 17.9995422293431,
+  "dominance": "0.0732",
+  "apr_30d": null,
+  "count_delegators": 23
+ },
+ {
+  "validator_hotkey": "5EZBDeVyb7ftFxnesRJMYkyBGTYaMapvUTggtf8YsfzvQTFU",
+  "validator_coldkey": "5H6b2ZTHXBZxzkJDJ37hhdQnJi6vCf1mfESttBW1r5oCZbX4",
+  "total_stake": "5493.651427394",
+  "total_stake_alpha": "5493.651427394",
+  "take": 8.99977111467155,
+  "dominance": "0.0721",
+  "apr_30d": null,
+  "count_delegators": 20
+ },
+ {
+  "validator_hotkey": "5DUB7kNLvvx8Dj7D8tn54N1C7Xok6GodNPQE2WECCaL9Wgpr",
+  "validator_coldkey": "5FUfruyVDoDsCty1Sh7tCmHVdpoC3XV1nUZYjhcpfe31Defk",
+  "total_stake": "5285.849623920",
+  "total_stake_alpha": "5257.095098876",
+  "take": 1.998931868467231,
+  "dominance": "0.0694",
+  "apr_30d": null,
+  "count_delegators": 124
+ },
+ {
+  "validator_hotkey": "5GZPtUjyp5d4j7aWWV9774caQAxxbsxNNM3nuaJYDPAEDjmt",
+  "validator_coldkey": "5HKYqfJrUFKYPMRFZZ7kfhUNEyHUbY2ZyEjQqKJf2RKVpeXM",
+  "total_stake": "5012.177483695",
+  "total_stake_alpha": "5012.177483695",
+  "take": 17.9995422293431,
+  "dominance": "0.0658",
+  "apr_30d": null,
+  "count_delegators": 18
+ },
+ {
+  "validator_hotkey": "5FsREvyUXSZWYRqVyQLDdpYmZZPnkhZyW6HjooozKP1nQkwu",
+  "validator_coldkey": "5CaCekuxb9pKQyLoxh3jbkEXig8fxjkeS4AQ6UmZa12xfQ9H",
+  "total_stake": "4909.418171968",
+  "total_stake_alpha": "4909.418171968",
+  "take": 17.9995422293431,
+  "dominance": "0.0645",
+  "apr_30d": null,
+  "count_delegators": 10
+ },
+ {
+  "validator_hotkey": "5ELzhHvgUqmnAYs74vFWjMMehXNeHkRtkreAa3g8QQS96PCp",
+  "validator_coldkey": "5ELzhHvgUqmnAYs74vFWjMMehXNeHkRtkreAa3g8QQS96PCp",
+  "total_stake": "4850.433128409",
+  "total_stake_alpha": "4850.433128409",
+  "take": 17.9995422293431,
+  "dominance": "0.0637",
+  "apr_30d": null,
+  "count_delegators": 40
+ },
+ {
+  "validator_hotkey": "5GZ2KuT2TtLbYTtsMcgAtazo6KQ4bc57ykZgyQv9oit3y7iq",
+  "validator_coldkey": "5GurNtB3yQFCh6CSmfH7LrYJDsvzup4diHZiaYtKe274nrMX",
+  "total_stake": "4796.023247866",
+  "total_stake_alpha": "4796.023247866",
+  "take": 17.9995422293431,
+  "dominance": "0.0630",
+  "apr_30d": null,
+  "count_delegators": 11
+ },
+ {
+  "validator_hotkey": "5DM7CPqPKtMSADhFKYsstsCS4Tm4Kd6PMXoh6DdqY4MtxmtX",
+  "validator_coldkey": "5H9iWYV8BDqm8VwgtUtASRWZ99BY1mLSSWQL3ryG1mB7oqRn",
+  "total_stake": "4609.311983205",
+  "total_stake_alpha": "1597.193135392",
+  "take": 7.899595635919737,
+  "dominance": "0.0605",
+  "apr_30d": 5.218086250208049,
+  "count_delegators": 359
+ },
+ {
+  "validator_hotkey": "5GxADSjVkV22Kbi7v4BTFsUzqTavrjkVNmf1zKq6FZLkYJ7H",
+  "validator_coldkey": "5EHTVJpnrvV5Z3aAifjkarzpGpP1qYyDkx7dB7xgTmkvHm6j",
+  "total_stake": "4454.635595104",
+  "total_stake_alpha": "4454.635595096",
+  "take": 17.9995422293431,
+  "dominance": "0.0585",
+  "apr_30d": null,
+  "count_delegators": 76
+ },
+ {
+  "validator_hotkey": "5HT9U1J85fyNVudFAHuhYSGajRth8r3kYo7hTvkUXFEEDhQD",
+  "validator_coldkey": "5Ecq83G3nVdacd35TfcUrEBxnvSVTB4dpAfzijnN8s5g8R8L",
+  "total_stake": "4304.584254553",
+  "total_stake_alpha": "3451.041201049",
+  "take": 8.499275196459907,
+  "dominance": "0.0565",
+  "apr_30d": 5.2183520423841525,
+  "count_delegators": 66
+ },
+ {
+  "validator_hotkey": "5Gy7xTzDwXYw4JV1TUUUt28PwUTQ95HBCYFJMwkaDmnbQUJ5",
+  "validator_coldkey": "5DxyiWpGqN5xXiczXcEGph51BcgTqcYKD5GKZqoACuc2sJkD",
+  "total_stake": "4299.789154157",
+  "total_stake_alpha": "4298.786320754",
+  "take": 17.9995422293431,
+  "dominance": "0.0565",
+  "apr_30d": null,
+  "count_delegators": 72
+ },
+ {
+  "validator_hotkey": "5DnqbBi4tYQZVR8DySJvmQ4gcEN94piu8hH6NiwnFzQxT5FW",
+  "validator_coldkey": "5EHdase3QHY1FSU2KoxzpbnkzGhxBZEVcWU85zyjrxG62KTK",
+  "total_stake": "4251.433346804",
+  "total_stake_alpha": "4251.433346804",
+  "take": 17.9995422293431,
+  "dominance": "0.0558",
+  "apr_30d": null,
+  "count_delegators": 14
+ },
+ {
+  "validator_hotkey": "5E7eSeRr2aHzCV7SkY4a2Pi5NXHrU4anZz3phEQgn4HCen2B",
+  "validator_coldkey": "5E7a4a7QETrNjoZ2SbVSJMaavrQeyTEaHgjBPDUDxBKjUaMZ",
+  "total_stake": "4113.485171830",
+  "total_stake_alpha": "4113.385131194",
+  "take": 17.9995422293431,
+  "dominance": "0.0540",
+  "apr_30d": null,
+  "count_delegators": 24
+ },
+ {
+  "validator_hotkey": "5C4xjnQkyKGsmwmEknMDYwQnw7zWaZ8BVbRs79MdGst3fYMk",
+  "validator_coldkey": "5FLYvgSLABgFkgK3m1KQJNm1wEHUimp1xRxePsedRG6N2yQC",
+  "total_stake": "4104.811283444",
+  "total_stake_alpha": "4104.811283444",
+  "take": 17.9995422293431,
+  "dominance": "0.0539",
+  "apr_30d": null,
+  "count_delegators": 33
+ },
+ {
+  "validator_hotkey": "5ECzcM7sixWNEeD6RbpeEHW1YcYMFejwHuvDBgQxVSjGyrMS",
+  "validator_coldkey": "5D2Jhtbnm7iAdKfjRk6DisXBnr1MEsYat8kXqaPNrVqJP3uE",
+  "total_stake": "3929.222316127",
+  "total_stake_alpha": "3929.222316127",
+  "take": 17.9995422293431,
+  "dominance": "0.0516",
+  "apr_30d": null,
+  "count_delegators": 23
+ },
+ {
+  "validator_hotkey": "5HKsvivbcTKKTJEWQpsQD5Fur8CdyibHwZb8xQzrJw5rM28H",
+  "validator_coldkey": "5CqTRwoFmme25YAbbwovR9rEic1UY7hYBLHxSk1PSfZ2jpmN",
+  "total_stake": "3765.233080465",
+  "total_stake_alpha": "3765.233080465",
+  "take": 0.0,
+  "dominance": "0.0494",
+  "apr_30d": null,
+  "count_delegators": 33
+ },
+ {
+  "validator_hotkey": "5G9K4zDrdcAE8F1MaaZNxLGXuhMApR5ENZGTs2wAEhiptHEf",
+  "validator_coldkey": "5FFDV7LGKVsVvyVbzSduzxQDPfBuJYHBM2QJPia5ikDivsXd",
+  "total_stake": "3473.556816133",
+  "total_stake_alpha": "3471.797348028",
+  "take": 17.9995422293431,
+  "dominance": "0.0456",
+  "apr_30d": null,
+  "count_delegators": 115
+ },
+ {
+  "validator_hotkey": "5EyBH8EkBKnzfB9PKXJYGzfTY7E8JbDrDvbFtFYtJzLRoj7R",
+  "validator_coldkey": "5CGTryXjAmwmb3mAFD6B5ba2iBXZBcS5dN9pHLBxRoeonigv",
+  "total_stake": "3397.294287559",
+  "total_stake_alpha": "3397.294287559",
+  "take": 17.9995422293431,
+  "dominance": "0.0446",
+  "apr_30d": null,
+  "count_delegators": 58
+ },
+ {
+  "validator_hotkey": "5EWwdZB7qCCMaAso5Mzcks4UUcPxKYvpAj32t5Mg1v6HSxoF",
+  "validator_coldkey": "5Fxp7QBG81X7PLdMkAe1RLCvqqfQSw9rJC5ppEQs9FP8qez9",
+  "total_stake": "3317.908990338",
+  "total_stake_alpha": "3317.908990338",
+  "take": 17.9995422293431,
+  "dominance": "0.0436",
+  "apr_30d": null,
+  "count_delegators": 25
+ },
+ {
+  "validator_hotkey": "5HmmmmhaoDbmt4KcYmAXETvfGBwFmcNgVCYSBH5JZRv6wrFf",
+  "validator_coldkey": "5HEEEExeJZ4Y8T2Go2GTxd6JyERJiu6KMvbDbZEjF99UmsZ3",
+  "total_stake": "3295.375552937",
+  "total_stake_alpha": "3295.375552937",
+  "take": 0.0,
+  "dominance": "0.0433",
+  "apr_30d": null,
+  "count_delegators": 9
+ },
+ {
+  "validator_hotkey": "5HK4vbGgLQdFKarN3hLVqNRbgQtQR5w3WTZ2tTnFHHLPgXpY",
+  "validator_coldkey": "5FhMsGJS7WYdwBzcgsTWxEtY7UCYLZdmBVLcNPmCxr3ppiKS",
+  "total_stake": "3293.618052432",
+  "total_stake_alpha": "3293.618052432",
+  "take": 17.9995422293431,
+  "dominance": "0.0432",
+  "apr_30d": null,
+  "count_delegators": 93
+ },
+ {
+  "validator_hotkey": "5FWiXLaW5s9q8xC7FrBZ3JkGJyC6Feh2Xep5awRWrJPesMpz",
+  "validator_coldkey": "5GEoS1vgDRBfo6G1eBtnbswMYjinatvJbfuhgNbJBCL5sCZ2",
+  "total_stake": "3282.610667402",
+  "total_stake_alpha": "3266.023644689",
+  "take": 17.9995422293431,
+  "dominance": "0.0431",
+  "apr_30d": null,
+  "count_delegators": 12
+ },
+ {
+  "validator_hotkey": "5CSrYw5nGquFeZKL1Py8H3vgqcEh2v9pzDaFnrCFySG5m5AY",
+  "validator_coldkey": "5GRBbS3aDep7cvR1NRm9Awp5HAF1o4HC7t59Y8HoheLZ6ZaP",
+  "total_stake": "3232.844596882",
+  "total_stake_alpha": "3232.844596882",
+  "take": 0.0,
+  "dominance": "0.0424",
+  "apr_30d": null,
+  "count_delegators": 17
+ },
+ {
+  "validator_hotkey": "5EvHrbHz8rT8DrWazxFhzfMsmscFtPE3qhRDeY4ggKZrBcxZ",
+  "validator_coldkey": "5GnW8owmMGn83WqL9JNYytmw458UYrTT6Ra5fH8TTUkzEbTb",
+  "total_stake": "3197.867788756",
+  "total_stake_alpha": "3197.867788756",
+  "take": 17.9995422293431,
+  "dominance": "0.0420",
+  "apr_30d": null,
+  "count_delegators": 41
+ },
+ {
+  "validator_hotkey": "5Et5W6p3PAccH2cA5KwgKPMsPMFtCDYrDx4BXz8RkxpAoFFj",
+  "validator_coldkey": "5Dx77dYUpHnBFshqa2JhazChFpPHTgkxzUMg7a32WAfQtPHp",
+  "total_stake": "3171.311458393",
+  "total_stake_alpha": "3171.311458393",
+  "take": 3.9993896391241317,
+  "dominance": "0.0416",
+  "apr_30d": null,
+  "count_delegators": 97
+ },
+ {
+  "validator_hotkey": "5EKtGWqskt8qBqdAZ78pSWRCYRuYmDc5XbwJPDqH1EpiSTEE",
+  "validator_coldkey": "5C9y6fnLPSzBeh1Np7f4DnGen42xV29nL9qZTDuwpVC4iTEE",
+  "total_stake": "3167.249085819",
+  "total_stake_alpha": "3167.249085819",
+  "take": 17.9995422293431,
+  "dominance": "0.0416",
+  "apr_30d": null,
+  "count_delegators": 8
+ },
+ {
+  "validator_hotkey": "5ECEsYL82fbXx9KfTZy7G2KXSurnScciJyAVMHZjekc8jUbn",
+  "validator_coldkey": "5ECEsYL82fbXx9KfTZy7G2KXSurnScciJyAVMHZjekc8jUbn",
+  "total_stake": "3105.546659738",
+  "total_stake_alpha": "3105.546659738",
+  "take": 17.9995422293431,
+  "dominance": "0.0408",
+  "apr_30d": null,
+  "count_delegators": 7
+ },
+ {
+  "validator_hotkey": "5EHGayLmiXfwz6oYmQFYmDz12RPXkhJw8Ty8RYVDeVZH9Q5L",
+  "validator_coldkey": "5DqEjRLyNN8k3WbEXhA36tyGG4YpWyPEcVSTa47XxspNHhc3",
+  "total_stake": "3077.137770917",
+  "total_stake_alpha": "2923.368468589",
+  "take": 17.9995422293431,
+  "dominance": "0.0404",
+  "apr_30d": null,
+  "count_delegators": 20
+ },
+ {
+  "validator_hotkey": "5DsnuvVczKJvrFphbzNnuRhiGhH48co7im1EzzvnWibWBp9S",
+  "validator_coldkey": "5DCsuLtioCCfgiNQvfe3kiUBDXMs6X4y9PrEiAX7rMZ2e5E3",
+  "total_stake": "2950.171501671",
+  "total_stake_alpha": "2950.171501671",
+  "take": 17.9995422293431,
+  "dominance": "0.0387",
+  "apr_30d": null,
+  "count_delegators": 48
+ },
+ {
+  "validator_hotkey": "5CyQFykVpfa9xgZVGgBsiNUpjbo1EihBTSkPvDC1FZbL1wxG",
+  "validator_coldkey": "5HTeZ5168DjjGWZgbvzGfysEAj9fnexF24gYFKJHENU5cc8a",
+  "total_stake": "2885.541783544",
+  "total_stake_alpha": "2885.541783544",
+  "take": 17.9995422293431,
+  "dominance": "0.0379",
+  "apr_30d": null,
+  "count_delegators": 33
+ },
+ {
+  "validator_hotkey": "5FxcZraZACr4L78jWkcYe3FHdiwiAUzrKLVtsSwkvFobBKqq",
+  "validator_coldkey": "5GP8N57T2oja6qR9y3FQDYjrEFxnhmx3ZuiadE64yw6h5For",
+  "total_stake": "2695.863962119",
+  "total_stake_alpha": "13.224872128",
+  "take": 17.9995422293431,
+  "dominance": "0.0354",
+  "apr_30d": 2.1362313237587522,
+  "count_delegators": 156
+ },
+ {
+  "validator_hotkey": "5CwL7enV3rXBRQai6nsPREhP79n72jhSFwEz7oSFiSEUsjqb",
+  "validator_coldkey": "5EcYQ3W77ndrmMWdvVQusoFqY8doxfP3U2zrh7xZQiaz7avY",
+  "total_stake": "2677.476197876",
+  "total_stake_alpha": "2677.476197876",
+  "take": 17.9995422293431,
+  "dominance": "0.0352",
+  "apr_30d": null,
+  "count_delegators": 25
+ },
+ {
+  "validator_hotkey": "5DFwFpurRFaT5VtjdsATUnRakGhvUdgCghF61457QbWdsnJp",
+  "validator_coldkey": "5H476hogQJb7hGEHpBKNU2gPPzbdpM8UU77DHcLu8y4yEuv1",
+  "total_stake": "2588.588244433",
+  "total_stake_alpha": "2588.426957921",
+  "take": 17.9995422293431,
+  "dominance": "0.0340",
+  "apr_30d": null,
+  "count_delegators": 53
+ },
+ {
+  "validator_hotkey": "5DCSySUE9aubXTpnnwu5hxBUaMJM7G1L2c5yjuSNaTNwoWyG",
+  "validator_coldkey": "5GgvCi6h7dNsC489T8UnUMv912SoEXpEUDVt71VJU1Td7WKh",
+  "total_stake": "2540.873219880",
+  "total_stake_alpha": "2540.873219880",
+  "take": 17.9995422293431,
+  "dominance": "0.0334",
+  "apr_30d": null,
+  "count_delegators": 20
+ },
+ {
+  "validator_hotkey": "5Exx2VcedZrFCydQSBJ8ZNdWVrymUFh6yFw67FJ3vERjKZVY",
+  "validator_coldkey": "5G694c15wAu1LKi9rpSQqJjpBfg4K1oiBxEm5QSVdVZAfp9f",
+  "total_stake": "2525.178857769",
+  "total_stake_alpha": "2525.072788359",
+  "take": 17.9995422293431,
+  "dominance": "0.0332",
+  "apr_30d": null,
+  "count_delegators": 146
+ },
+ {
+  "validator_hotkey": "5DjtmV76CRvxZqd68fDwWyTmsfqUZ5EUXVJ21FKTBzwLT4Kd",
+  "validator_coldkey": "5DpyynAcSXrbJCtsdrysBk1PvTagukcGcYtgCEAAESK4kdm5",
+  "total_stake": "2458.405064142",
+  "total_stake_alpha": "794.479544812",
+  "take": 0.0,
+  "dominance": "0.0323",
+  "apr_30d": 5.778979148247097,
+  "count_delegators": 38
+ },
+ {
+  "validator_hotkey": "5HBg742kVS1KXhKQGJhEMsyNcxatQzpyttipazfqGJSBS98o",
+  "validator_coldkey": "5HQQjehwPkZD8Rhm3iATiZ6a3A8wwj16Zvxt9vB4ucihZ6sJ",
+  "total_stake": "2343.984877595",
+  "total_stake_alpha": "2343.984877595",
+  "take": 17.9995422293431,
+  "dominance": "0.0308",
+  "apr_30d": null,
+  "count_delegators": 21
+ },
+ {
+  "validator_hotkey": "5CkmTfQH8UbYAbohFr2m3jPm5gWJ6L3XrSqHd1ijKuzz4iZ5",
+  "validator_coldkey": "5DFuaMasyQtPhXcsuoYEyJmCVSRtzKxsTKFTA4SrpcGXBxJn",
+  "total_stake": "2333.210257461",
+  "total_stake_alpha": "2333.210257461",
+  "take": 17.9995422293431,
+  "dominance": "0.0306",
+  "apr_30d": null,
+  "count_delegators": 16
+ },
+ {
+  "validator_hotkey": "5EL9y2gdesAcPiPmoyFKABToiui3RkXewiKxdTMmes34ZdNf",
+  "validator_coldkey": "5CXGaDJsffVeBK4CDhBNMVK6MH7fHbL7AbnjzZ8XP6QzFLWm",
+  "total_stake": "2211.969267780",
+  "total_stake_alpha": "2211.969267780",
+  "take": 17.9995422293431,
+  "dominance": "0.0290",
+  "apr_30d": null,
+  "count_delegators": 18
+ },
+ {
+  "validator_hotkey": "5EAdPk767CtE8HhjhjAUNtLzd8vNm9Nm6fq9h3PGSL2VpYDc",
+  "validator_coldkey": "5GaET4LPiVs8LhWFSCsfmAGfFnqeaACb3zFoZbfVUKz3XTPo",
+  "total_stake": "2136.918808222",
+  "total_stake_alpha": "960.066233315",
+  "take": 8.99977111467155,
+  "dominance": "0.0281",
+  "apr_30d": 5.179517720718312,
+  "count_delegators": 28
+ },
+ {
+  "validator_hotkey": "5EqYdsxW1EYfb7PdJrazCYd1JuunqhABtHSWKh34jPbQoaUf",
+  "validator_coldkey": "5Cu4wAKssYfvEVCaUASoswSQWmdsgiAuV8EBp4KpgNeUUYba",
+  "total_stake": "2105.842091216",
+  "total_stake_alpha": "613.249959199",
+  "take": 17.9995422293431,
+  "dominance": "0.0277",
+  "apr_30d": 4.938793791068951,
+  "count_delegators": 96
+ },
+ {
+  "validator_hotkey": "5Dnkprjf9fUrvWq3ZfFP8WrUNSjQws6UoHkbDfR1bQK8pFhW",
+  "validator_coldkey": "5GHtVze5TpNih1iRriz4rK1gDJiUdHkMTSR9X9Wc6Nk6LyiT",
+  "total_stake": "2009.450917137",
+  "total_stake_alpha": "2009.450917137",
+  "take": 17.9995422293431,
+  "dominance": "0.0264",
+  "apr_30d": null,
+  "count_delegators": 22
+ },
+ {
+  "validator_hotkey": "5CDZ527X1CiStK1ViGkbC4EjVoouwiGW4ijRKRFfrLpQfftn",
+  "validator_coldkey": "5H3mfhC8DS853nezGzh73rRnrFqPaPXtaCR8jDtgkSCHrfvb",
+  "total_stake": "1873.521657136",
+  "total_stake_alpha": "1873.521657136",
+  "take": 17.9995422293431,
+  "dominance": "0.0246",
+  "apr_30d": null,
+  "count_delegators": 25
+ },
+ {
+  "validator_hotkey": "5DLQGc9DoabXWGp4s4vktHyGEA3itg8twResPfDZ4qw8RZJV",
+  "validator_coldkey": "5Gj3HZJdLC1hASrn32NR4mttimJ8UPb63ftJATUraNMuWohX",
+  "total_stake": "1858.289355620",
+  "total_stake_alpha": "1681.176834583",
+  "take": 17.9995422293431,
+  "dominance": "0.0244",
+  "apr_30d": 3.6944286931578225,
+  "count_delegators": 10
+ },
+ {
+  "validator_hotkey": "5HTwtytUfeUhK4p8NRCGppjUZrhJ5ckoRHeVWEQafg2N1Zo6",
+  "validator_coldkey": "5CG1eFiaZkWTCUEjD23i7Uiu6AjTkLkgkCu3EyXKFFAkkT2T",
+  "total_stake": "1853.704439008",
+  "total_stake_alpha": "1853.704439008",
+  "take": 17.9995422293431,
+  "dominance": "0.0243",
+  "apr_30d": null,
+  "count_delegators": 21
+ },
+ {
+  "validator_hotkey": "5EHTRVbjGxFRWyUT5WzGbR4PkXt9WHscmNDQYBu6bE1Tesah",
+  "validator_coldkey": "5D7Z4zTkWbWvh33httgrv1PH8uMvsKE9Y6cYMJ72DPUjbWfS",
+  "total_stake": "1763.249832015",
+  "total_stake_alpha": "0.000000000",
+  "take": 17.9995422293431,
+  "dominance": "0.0232",
+  "apr_30d": null,
+  "count_delegators": 1
+ },
+ {
+  "validator_hotkey": "5FCN4P1KqFtsgBk29ABeDZuAnhrcHP2iTN2fG1kBefJBhBLd",
+  "validator_coldkey": "5Dc5NmEUptDeMLrxDSvg8kfCToxJkiF47apAYSVTycAVvDN4",
+  "total_stake": "1750.028354705",
+  "total_stake_alpha": "1750.028354705",
+  "take": 5.999847409781033,
+  "dominance": "0.0230",
+  "apr_30d": null,
+  "count_delegators": 20
+ },
+ {
+  "validator_hotkey": "5EFpBX49DF5rKehM8fH4gxVbwjCDiR7CR888RrGHdbrgJaZz",
+  "validator_coldkey": "5FgzfjUVio8igpSvechWpzQMC2PS6GQLV9cJzge5xUKEeHLd",
+  "total_stake": "1687.827782290",
+  "total_stake_alpha": "1687.827782290",
+  "take": 17.9995422293431,
+  "dominance": "0.0222",
+  "apr_30d": null,
+  "count_delegators": 3
+ },
+ {
+  "validator_hotkey": "5FNVgRnrxMibhcBGEAaajGrYjsaCn441a5HuGUBUNnxEBLo9",
+  "validator_coldkey": "5DwHzMhBXPGPSSxnPzp3J8Y12UyYmU17nppQ8oHum6yrRjSk",
+  "total_stake": "1647.189436925",
+  "total_stake_alpha": "1647.089484092",
+  "take": 0.0,
+  "dominance": "0.0216",
+  "apr_30d": null,
+  "count_delegators": 108
+ },
+ {
+  "validator_hotkey": "5CqRMuYSSqYkSa8AM3VawVfdyUhyBufyesvvgh3vCgaGb9Ed",
+  "validator_coldkey": "5ENrWG7XFS7bcTnZFhYqj4W8EAAeYS3hAFUQfPPDMWeKHEcx",
+  "total_stake": "1621.268236119",
+  "total_stake_alpha": "1248.334905170",
+  "take": 8.99977111467155,
+  "dominance": "0.0213",
+  "apr_30d": 5.436381682972317,
+  "count_delegators": 86
+ },
+ {
+  "validator_hotkey": "5FpsgU3JFa8S2GnngH92J9vtHHi4PYgZzxGXnwdFNwEwt9h8",
+  "validator_coldkey": "5GgMeLFN4YssT6f9i9pZpRmczt8GYDsCZ1nYPiGRcTPWn3AA",
+  "total_stake": "1537.987185050",
+  "total_stake_alpha": "1527.967048085",
+  "take": 17.9995422293431,
+  "dominance": "0.0202",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5H6Dezn7frLQbNFk2pEKFtzE2YjRJu7KfdsitF3waiUAS2Zj",
+  "validator_coldkey": "5H8dNvi1jZRe1dcYN2FdknWKxfGx6u1o9pYm5zRMCZyy2Ex3",
+  "total_stake": "1535.900448145",
+  "total_stake_alpha": "1535.900448145",
+  "take": 17.9995422293431,
+  "dominance": "0.0202",
+  "apr_30d": null,
+  "count_delegators": 8
+ },
+ {
+  "validator_hotkey": "5D5ZYpLyrmUUkyc8Jxz3DHmAxnWDMavoBgXrdPnVmenDSipQ",
+  "validator_coldkey": "5ELhAB4c1ZeAtCXUGoVLzWzByzqetQtFtc7VJEWpwrbFuuwg",
+  "total_stake": "1509.563715926",
+  "total_stake_alpha": "1509.563715926",
+  "take": 17.9995422293431,
+  "dominance": "0.0198",
+  "apr_30d": null,
+  "count_delegators": 1
+ },
+ {
+  "validator_hotkey": "5GZF6tazCNnAr24X7RtVwGK13Lo9Q9tpSCzrxT1rJesWDU54",
+  "validator_coldkey": "5EjZ5iu2gdX5ruTLk85kTj7dqULHoiDYBVPwCKXM4A44aJbh",
+  "total_stake": "1481.139168010",
+  "total_stake_alpha": "1481.139168010",
+  "take": 17.9995422293431,
+  "dominance": "0.0194",
+  "apr_30d": null,
+  "count_delegators": 1
+ },
+ {
+  "validator_hotkey": "5DRPoRiBSPNvgSvRsehaUhtXqPgXYrds8VS42vdzT5MzcpZV",
+  "validator_coldkey": "5CJCRGep3iyMUoaRb1FVNqXSuU8bcijfDBwVvZiQHSmGPTjT",
+  "total_stake": "1468.377313156",
+  "total_stake_alpha": "1463.791424343",
+  "take": 17.9995422293431,
+  "dominance": "0.0193",
+  "apr_30d": null,
+  "count_delegators": 79
+ },
+ {
+  "validator_hotkey": "5F74XGivtcYHShWybigRAuqFzdUqp4XxwK6G29rsfT6WNBDs",
+  "validator_coldkey": "5FWh37LfVV5LE9dZA91STzbtebh6vxYa3MH71c621sYafo1L",
+  "total_stake": "1394.412183227",
+  "total_stake_alpha": "1394.363393636",
+  "take": 17.9995422293431,
+  "dominance": "0.0183",
+  "apr_30d": null,
+  "count_delegators": 23
+ },
+ {
+  "validator_hotkey": "5HdTZQ6UXD7MWcRsMeExVwqAKKo4UwomUd662HvtXiZXkxmv",
+  "validator_coldkey": "5DhZRCHKLtMoj7Hg3zCyp3m4X6auxc9brN1eYe27MkgYd7yS",
+  "total_stake": "1350.939565735",
+  "total_stake_alpha": "1350.859263061",
+  "take": 17.9995422293431,
+  "dominance": "0.0177",
+  "apr_30d": null,
+  "count_delegators": 63
+ },
+ {
+  "validator_hotkey": "5E6yHkmZmSpBT5aa2rNZcmeYa1y3N9jw1h7g53oNPzMUpnqG",
+  "validator_coldkey": "5DFXLt141UTvEipx7EmpqpEY2Kp7nvpE4QsMfiT16anxYkNU",
+  "total_stake": "1299.458469440",
+  "total_stake_alpha": "721.925406218",
+  "take": 17.9995422293431,
+  "dominance": "0.0171",
+  "apr_30d": null,
+  "count_delegators": 34
+ },
+ {
+  "validator_hotkey": "5FxKBU6Be45FHt1tZKZKWtsjgNFK1bxHBmUDxXDhj6fGeHW3",
+  "validator_coldkey": "5EqUxGCMsb8GD9zdrgacVhewrePkiFG6TCSCo2ona4xvyfrn",
+  "total_stake": "1281.059217602",
+  "total_stake_alpha": "1248.911847659",
+  "take": 17.9995422293431,
+  "dominance": "0.0168",
+  "apr_30d": null,
+  "count_delegators": 5
+ },
+ {
+  "validator_hotkey": "5ED4s3B3syimeARcw2gEDZVErvQeLz26jd9XCk9KczqpwW2Q",
+  "validator_coldkey": "5CFVA7aPkGRYhYThumb9UQkPPZv7kzm2ieREHVjxecaYqi3u",
+  "total_stake": "1233.084151196",
+  "total_stake_alpha": "1233.084151196",
+  "take": 17.9995422293431,
+  "dominance": "0.0162",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5GCA7V4tUNFEVCWEjF2H21naWYMJQN3D4zjVCqkL9hcPype3",
+  "validator_coldkey": "5Fhf1qdoQxqxbj3rL3gpSdAvhELvS9qrwCQRL6YmFptbkoza",
+  "total_stake": "1223.774248268",
+  "total_stake_alpha": "1223.774248268",
+  "take": 17.9995422293431,
+  "dominance": "0.0161",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5HNjFeSd7hNgn2iWGPcreRNVBPcreJsaEr6HWdvr4FpgBp1n",
+  "validator_coldkey": "5DHBH14hxY3a7X3kHNWWt7FcjXj8XHZrZy7Lcm4mKkzLNGSd",
+  "total_stake": "1192.653793050",
+  "total_stake_alpha": "1192.653793050",
+  "take": 17.9995422293431,
+  "dominance": "0.0157",
+  "apr_30d": null,
+  "count_delegators": 20
+ },
+ {
+  "validator_hotkey": "5GuiHBTfciFauoF1XuyvVuWYrQaS7LExrbsqV5EmDU2ibJEz",
+  "validator_coldkey": "5HjCYVfrWSkzTfJM5rkWBW3qTTJqXEFUzZrKty5hodpgfjyW",
+  "total_stake": "1167.154990728",
+  "total_stake_alpha": "1167.154990728",
+  "take": 17.9995422293431,
+  "dominance": "0.0153",
+  "apr_30d": null,
+  "count_delegators": 18
+ },
+ {
+  "validator_hotkey": "5HWVxikTvhkzXFwcZuvpswJUiUGDUn9146zDoECr2ZBtFxvK",
+  "validator_coldkey": "5EWzZCNsJe72k44Jd9oPUXRRkxVgFAtjyohgSwmTu6F8MBHM",
+  "total_stake": "1162.293508814",
+  "total_stake_alpha": "1162.293508814",
+  "take": 17.9995422293431,
+  "dominance": "0.0153",
+  "apr_30d": null,
+  "count_delegators": 11
+ },
+ {
+  "validator_hotkey": "5GWM7DGraVNtpTHK41rNY6pBmkJKeUJ8riS6znGTj1Q6tgKT",
+  "validator_coldkey": "5EprSTPWJByh3GBKwkMz2TnbSapgbkRM6UUDkGcwx1gVg4bn",
+  "total_stake": "1146.098359948",
+  "total_stake_alpha": "0.000000000",
+  "take": 17.9995422293431,
+  "dominance": "0.0150",
+  "apr_30d": null,
+  "count_delegators": 1
+ },
+ {
+  "validator_hotkey": "5ExuWpCMp2fUEd9NmobV6yzFN5uq88sgsGZfV7GEtKXkH5HH",
+  "validator_coldkey": "5FX6kmhYwTYRFaZjxEo7k9DaG8qRmqrJtLTMGRgnfjRcXiWU",
+  "total_stake": "1144.066582561",
+  "total_stake_alpha": "1144.066582561",
+  "take": 17.9995422293431,
+  "dominance": "0.0150",
+  "apr_30d": null,
+  "count_delegators": 22
+ },
+ {
+  "validator_hotkey": "5DAmVrUgpTX9xmRyZ7R3UUFNSzh7ZNY6qYxv9N4VeCq6mHHL",
+  "validator_coldkey": "5GxEEHxLWpvcAGghL8LG7xNjrxZk4SEPW1VT43hGPZ2TP9mZ",
+  "total_stake": "1133.968093284",
+  "total_stake_alpha": "1133.783708986",
+  "take": 0.0,
+  "dominance": "0.0149",
+  "apr_30d": null,
+  "count_delegators": 103
+ },
+ {
+  "validator_hotkey": "5FQmDdKuJgkkBhY2Bd4gdBcPy79DkBaFCXtawBp1e48zuvDW",
+  "validator_coldkey": "5C7sX7pdVXVMGPu8ratNMTmC5gEsFrGqWJzvCNPQPya7eUAw",
+  "total_stake": "1127.541571041",
+  "total_stake_alpha": "1127.541571041",
+  "take": 17.9995422293431,
+  "dominance": "0.0148",
+  "apr_30d": null,
+  "count_delegators": 1
+ },
+ {
+  "validator_hotkey": "5F7dvCS7mdzJU4o9bAUx4LPgpF3XeMM1XEz9nVqVNga9r6LW",
+  "validator_coldkey": "5CP6HRUVwiMYEvNBEyvxosBxiAhgLv4uiQ5xLigoeHuLDnTT",
+  "total_stake": "1117.961921589",
+  "total_stake_alpha": "0.480800008",
+  "take": 9.999237048905165,
+  "dominance": "0.0147",
+  "apr_30d": 5.386026615654185,
+  "count_delegators": 11
+ },
+ {
+  "validator_hotkey": "5GEveqsFY36ZQDAQ9Gx21Q5q7s69TPyNcu2aNZvhkhTZyVXc",
+  "validator_coldkey": "5EAUFezDj6xBvHRWfSXRpkhfMiUCDzKMvQKfhZXyVL9dsA9f",
+  "total_stake": "1110.556922466",
+  "total_stake_alpha": "1110.556922466",
+  "take": 17.9995422293431,
+  "dominance": "0.0146",
+  "apr_30d": null,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5H3xdf9fnsySkhEjyWFnwndAii2Dj9LrtDh2oDtSzej2ZXvt",
+  "validator_coldkey": "5Cha4jkWBTwwDdQVGcjc55HmayRBMRBZD8D8TQDrS1mJvsTx",
+  "total_stake": "1108.261217873",
+  "total_stake_alpha": "1108.261217865",
+  "take": 17.9995422293431,
+  "dominance": "0.0146",
+  "apr_30d": null,
+  "count_delegators": 19
+ },
+ {
+  "validator_hotkey": "5H6yVWofkLbrJBmKwSvCd4fT6kYnc5jXn9kZ7H6GxUESnK62",
+  "validator_coldkey": "5DhQLwJDWZXzJA354NwNjHZgcwaSpafiTp7HBTp8JS1XW4TK",
+  "total_stake": "1105.356222627",
+  "total_stake_alpha": "2.365435419",
+  "take": 17.9995422293431,
+  "dominance": "0.0145",
+  "apr_30d": 3.1780421659475233,
+  "count_delegators": 2
+ },
+ {
+  "validator_hotkey": "5C8WCWP4VKStzGWCM8ToKC2FqywbWorWnciVFsL71cmL7xhH",
+  "validator_coldkey": "5H919mpvnt1KPfzMTBDDrxi2b9oST2spHkmDNG3tzRe2jUPz",
+  "total_stake": "1104.149760529",
+  "total_stake_alpha": "1.162068298",
+  "take": 17.9995422293431,
+  "dominance": "0.0145",
+  "apr_30d": 2.0596459539002647,
+  "count_delegators": 3
+ },
+ {
+  "validator_hotkey": "5DqrUa2z6E9taJdY8FGiPCrtCswsEjHjPbVo5xcTw2GqvKZm",
+  "validator_coldkey": "5DqrUa2z6E9taJdY8FGiPCrtCswsEjHjPbVo5xcTw2GqvKZm",
+  "total_stake": "1076.680828599",
+  "total_stake_alpha": "1076.680828599",
+  "take": 17.9995422293431,
+  "dominance": "0.0141",
+  "apr_30d": null,
+  "count_delegators": 5
+ },
+ {
+  "validator_hotkey": "5FQsFkui1UvS7S7Sf3JAqN9FPCR7RmufSEZTGuVPPN5EDmsN",
+  "validator_coldkey": "5CnwnkkCxrrNDuhy8Vvptd6j6ebrv9Z6mrTzD479f7uAiYat",
+  "total_stake": "1045.961727193",
+  "total_stake_alpha": "1045.961727193",
+  "take": 17.9995422293431,
+  "dominance": "0.0137",
+  "apr_30d": null,
+  "count_delegators": 27
+ },
+ {
+  "validator_hotkey": "5GBPpoapMzcHFbmUMdkDhx8vmWfy75bqBbFavp6s2Xzt9XQL",
+  "validator_coldkey": "5EZd1CQyCM9oUQhfCzCzhZhVDA1ehWrHvc2RAKQ4MbDHrpJK",
+  "total_stake": "1015.013252208",
+  "total_stake_alpha": "1015.013252208",
+  "take": 17.9995422293431,
+  "dominance": "0.0133",
+  "apr_30d": null,
+  "count_delegators": 11
+ }
+]
