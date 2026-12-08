@@ -51,10 +51,16 @@ sage ask "how has subnet 64 price moved?"
 sage ask "where is stake flowing?"
 sage ask "what is the subnet registration cost trend?"
 sage ask "who are the top validators by stake?"
+sage ask "which subnets have the strongest momentum?"
+sage ask "are validators on subnet 64 copying weights?"
 sage ask "hello"            # lists what it can answer
 
 sage snapshot --netuid 64   # save a JSON snapshot for later diffing
 sage snapshot --all         # snapshot the whole subnet list
+sage evidence "are validators on subnet 64 copying weights?" --out bundle.json
+sage dashboard              # static HTML from snapshots (no server, no JS)
+sage backtest --top 5 --window 30   # momentum baseline (see docs/backtest.md)
+sage mcp                    # MCP server on stdio (5 tools)
 sage --help
 ```
 
@@ -63,7 +69,7 @@ sage --help
 responses — that is how the test suite works, and how the demo runs without
 a network.
 
-## What it can answer (Phase 1)
+## What it can answer (Phases 1 + 2)
 
 | Question | Analysis | Source |
 | --- | --- | --- |
@@ -73,10 +79,23 @@ a network.
 | Where is stake flowing? | Alpha-stake delta between two snapshots | `sage snapshot --all` × 2 |
 | Registration cost trend? | 30-day reg-cost series | Taoswap `/v2/subnets/network-reg-cost/` |
 | Top validators? | Stake ranking + HHI/Gini of validator stake | Taoswap `/v2/validators/` |
+| Strongest momentum? | 30-day return ranking | Taoswap `/v2/subnets/` |
+| Are validators copying weights? | Weight-vector cosine + exact duplicates | Chain SDK `neurons.all(lite=False)` |
+| Backtest baseline? | Top-5 momentum, 30-day rebalance vs equal-weight benchmark | Taoswap candles — see `docs/backtest.md` for the definition and limits |
 
 Stake flow and validator churn need two snapshots because Taoswap does not
 publish flow in a single fetch — the tool says so honestly instead of
 inventing numbers.
+
+## MCP server
+
+`sage mcp` (or `sage-mcp`) serves 5 tools over stdio: `ask_network`,
+`subnet_health`, `emission_drift`, `concentration`, `weight_copy_check`.
+Stdout is the protocol channel — all logging goes to stderr. Every tool
+runs under a 60 s deadline; failures return `isError: true` with a
+structured error envelope (`{error: {code, message, tool, retryable}}`).
+"Unavailable" (e.g. the weights matrix cannot be resolved) is a
+successful diagnostic result, not an error.
 
 ## Narration providers
 
@@ -86,7 +105,7 @@ key at all ($0).
 
 | Provider | Model | Key | Status |
 | --- | --- | --- | --- |
-| SN19 Nineteen (Subnet 19) | Llama 3.1 8B | `NINETEEN_API_KEY` | **UNVERIFIED — no account created yet.** Advertised "Less Than $0.00 / M Tokens" (footnote: "currently"); email signup, no card, no phone per third-party review. Verify live before relying on it. |
+| SN19 Nineteen (Subnet 19) | Llama 3.1 8B | `NINETEEN_API_KEY` | **UNVERIFIED — signup BLOCKED 8 Dec 2026.** nineteen.ai has no email signup; the "Generate a fingerprint" button silently does nothing with a valid reCAPTCHA (confirmed by the user's own ~15 clicks across 3 browsers). No account, no key. Adapter implemented, unverified pending the site fix — see `docs/subnets-integrated.md`. Template narration is the default. |
 | Chutes SN64 | DeepSeek V3.1 | `CHUTES_API_KEY` | Paid, BYO key, optional |
 | Targon SN4 | Llama 3.1 8B | `TARGON_API_KEY` | Paid, BYO key, optional |
 
@@ -98,8 +117,10 @@ NINETEEN_API_KEY=... sage ask "is subnet 64 concentrated?" --llm
 
 ```
 src/subnetsage/
-  cli.py            # `sage ask|snapshot|version` (Typer)
+  cli.py            # `sage ask|snapshot|evidence|dashboard|backtest|mcp|version` (Typer)
   evidence.py       # Evidence: source, endpoint, block, fetched_at, hash
+  mcp_server.py     # MCP server (stdio, 5 tools, stderr-only logging)
+  dashboard.py      # static HTML dashboard from snapshots (no JS, no external assets)
   data/
     taoswap.py      # Taoswap REST client (free, no key)
     chain.py        # ChainAdapter: bittensor SDK behind plain dicts
@@ -108,6 +129,7 @@ src/subnetsage/
     models.py       # Pydantic models (validation at the edge)
   analysis/
     emission.py  stakeflow.py  concentration.py  churn.py
+    momentum.py  weightcopy.py
   agent/
     planner.py      # question -> deterministic plan (keyword router)
     narrator.py     # template narrator + LLM number post-validation
@@ -116,7 +138,10 @@ tests/
   fixtures/         # recorded live responses; tests never hit the network
 docs/
   verification.md   # live verification log (what was checked, when, how)
-  gate1-review.md   # design review record
+  gate1-review.md   # Phase 1 design review record
+  gate1-review-phase2.md  # Phase 2 design review record
+  backtest.md       # backtest baseline definition + limits
+  subnets-integrated.md   # which subnets are integrated, verification status
 ```
 
 ## Data sources (all free, verified live 8 Dec 2026)
@@ -139,12 +164,14 @@ $0.05), explicitly not required.
 
 ## Roadmap
 
-- **Checkpoint #2 (13–22 Dec):** MCP server (stdio, 5 tools), weight-copy
-  check (needs the weights matrix — `neurons.all(lite=False)` or the
-  `weights` namespace, still to verify), static HTML dashboard from
-  snapshots, alert/evidence-bundle command.
-- **Finalisation (3–11 Jan):** docs, demo video, pitch deck, track decision
-  (Track 3 if SN19 is live and demonstrable, else Track 2).
+- **Checkpoint #2 (13–22 Dec) — DONE 8 Dec 2026:** MCP server (stdio,
+  5 tools), weight-copy check (weights matrix read via
+  `neurons.all(lite=False)`; SN64 probe at block 9675184 showed raw
+  cosine is not a copy signal — see `docs/verification.md`), static
+  HTML dashboard from snapshots, evidence-bundle command, momentum +
+  backtest baseline.
+- **Finalisation (3–11 Jan):** docs, demo video, pitch deck, track
+  decision (Track 3 if SN19 is live and demonstrable, else Track 2).
 
 ## Licence
 

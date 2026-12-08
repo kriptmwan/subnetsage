@@ -32,6 +32,10 @@ def extract_netuid(question: str) -> int | None:
 def route(question: str) -> Plan:
     q = question.lower()
     netuid = extract_netuid(question)
+    if any(w in q for w in ("weight", "copi", "identical", "weight-copy", "weight copy")):
+        return Plan(kind="weight_copy", netuid=netuid, question=question)
+    if any(w in q for w in ("momentum", "moment")):
+        return Plan(kind="momentum", netuid=netuid, question=question)
     if any(w in q for w in ("emission", "emisi")):
         if "gain" in q or "naik" in q or "most" in q and "gain" in q:
             return Plan(kind="emission_gainers", window=_window(q), question=question)
@@ -63,5 +67,7 @@ HELP_TEXT = (
     '- How has a subnet price moved? ("how has subnet 64 price moved?")\n'
     "- Where is stake flowing? (\"where is stake flowing?\")\n"
     '- What does registration cost? ("what is the subnet registration cost trend?")\n'
-    '- Who are the top validators? ("who are the top validators by stake?")'
+    '- Who are the top validators? ("who are the top validators by stake?")\n'
+    '- Which subnets have the strongest momentum? ("which subnets have the strongest momentum?")\n'
+    '- Are validators on a subnet copying weights? ("are validators on subnet 64 copying weights?")'
 )

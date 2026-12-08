@@ -22,6 +22,7 @@ call is ever signed, no transaction is ever submitted.
 
 from __future__ import annotations
 
+import concurrent.futures
 import time
 
 from ..evidence import Evidence, now_iso, payload_hash
@@ -110,6 +111,73 @@ class ChainAdapter:
             endpoint="subnets.all()",
             fetched_at=now_iso(),
             payload_hash=payload_hash(str(len(out)).encode()),
+            block=block,
+        )
+
+    def neurons_with_weights(
+        self, netuid: int, timeout_s: float = 60.0
+    ) -> tuple[dict, Evidence]:
+        """Neurons with their weight vectors (``neurons.all(lite=False)``).
+
+        Verified live 8 Dec 2026: each neuron's ``raw`` record carries
+        ``weights`` as ``[[miner_uid, u16 value], ...]`` and ``bonds``.
+        The call runs in a thread with a timeout — the sync SDK call has
+        no timeout of its own, and a slow node must not hang the caller
+        (notably the MCP server). Subnets with >512 neurons are refused
+        as too large for a pairwise comparison.
+        """
+        sub = self._connect()
+
+        def _fetch():
+            return sub.neurons.all(netuid, lite=False)
+
+        try:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=1) as ex:
+                neurons = ex.submit(_fetch).result(timeout=timeout_s)
+        except concurrent.futures.TimeoutError as e:
+            raise ChainUnavailable(
+                f"neurons.all({netuid}, lite=False) timed out after "
+                f"{timeout_s}s"
+            ) from e
+        except Exception as e:
+            raise ChainUnavailable(
+                f"neurons.all({netuid}, lite=False) failed: {e}"
+            ) from e
+        if len(neurons) > 512:
+            raise ChainUnavailable(
+                f"subnet {netuid} has {len(neurons)} neurons — too large "
+                "for a pairwise weight comparison (cap 512)"
+            )
+        block = int(sub.block)
+        out = []
+        for n in neurons:
+            raw = n.raw or {}
+            out.append(
+                {
+                    "uid": int(n.uid),
+                    "hotkey": str(n.hotkey),
+                    "validator_permit": bool(n.validator_permit),
+                    "weights": [
+                        [int(u), int(v)] for u, v in (raw.get("weights") or [])
+                    ],
+                    "validator_trust": raw.get("validator_trust"),
+                    "trust": raw.get("trust"),
+                }
+            )
+        payload = {
+            "netuid": netuid,
+            "block": block,
+            "fetched_at": now_iso(),
+            "num_uids": len(out),
+            "neurons": out,
+        }
+        return payload, Evidence(
+            source="bittensor-sdk",
+            endpoint=f"neurons.all({netuid}, lite=False)",
+            fetched_at=payload["fetched_at"],
+            payload_hash=payload_hash(
+                str(len(out)).encode() + str(block).encode()
+            ),
             block=block,
         )
 

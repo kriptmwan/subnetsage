@@ -49,6 +49,8 @@ class TemplateNarrator:
             "stake_flow": self._stake_flow,
             "reg_cost": self._reg_cost,
             "validators": self._validators,
+            "weight_copy": self._weight_copy,
+            "momentum": self._momentum,
             "help": self._help,
         }.get(plan.kind, self._help)
         return fn(plan, result, citations)
@@ -155,6 +157,61 @@ class TemplateNarrator:
             )
         lines.append(f"Concentration of validator stake: HHI {r['hhi']}, Gini {r['gini']}.")
         return Answer(title="Top validators", lines=lines, citations=cits)
+
+    def _weight_copy(self, plan: Plan, r: dict, cits: list[Evidence]) -> Answer:
+        if r.get("status") == "unavailable":
+            return Answer(
+                title=f"Weight copy — SN{r['netuid']} unavailable",
+                lines=[
+                    f"Weight data could not be resolved: {r['reason']}",
+                    f"Paths tried: {', '.join(r['tried'])}.",
+                    "This is a diagnostic result, not a finding.",
+                ],
+                citations=cits,
+            )
+        lines = [
+            f"SN{r['netuid']} (block {r['block']}): verdict "
+            f"{r['verdict']} ({r['validators_with_weights']} validators "
+            f"with weights, {r['zero_weight_validators']} with none).",
+            f"  - Pairwise cosine: median {r['distribution']['median']}, "
+            f"mean {r['distribution']['mean']}, max "
+            f"{r['distribution']['max']} over "
+            f"{r['distribution']['pairs_compared']} pairs; "
+            f"{r['distribution']['above_0.9']} above 0.9.",
+        ]
+        for g in r["identical_groups"]:
+            lines.append(
+                f"  - {g['size']} validators share a bit-identical weight "
+                f"vector: uids {', '.join(str(u) for u in g['uids'])}."
+            )
+        for note in r["notes"]:
+            lines.append(f"  - Note: {note}")
+        return Answer(
+            title=f"Weight copy — SN{r['netuid']}",
+            lines=lines,
+            citations=cits,
+        )
+
+    def _momentum(self, plan: Plan, r: dict, cits: list[Evidence]) -> Answer:
+        lines = [
+            f"Strongest 30-day momentum ({r['universe']} subnets ranked, "
+            f"{r['excluded_no_data']} excluded for missing data):"
+        ]
+        for row in r["top"]:
+            lines.append(
+                f"  - SN{row['netuid']} ({row.get('name') or 'unnamed'}): "
+                f"{row['return_30d_pct']:+.2f}% over 30 days "
+                f"(7-day: {row['return_7d_pct']:+.2f}%)."
+            )
+        lines.append(
+            "Momentum is a historical ranking, not a forecast. For the "
+            "backtest baseline and its limits, see docs/backtest.md."
+        )
+        return Answer(
+            title="Momentum — top subnets by 30-day return",
+            lines=lines,
+            citations=cits,
+        )
 
     def _help(self, plan: Plan, r: dict, cits: list[Evidence]) -> Answer:
         return Answer(

@@ -5,10 +5,19 @@ https://api.nineteen.ai/v1 — Llama 3.1 8B advertised at "Less Than $0.00 /
 M Tokens" (footnote: "currently"). Key from nineteen.ai/app (email signup,
 no card, no phone — per third-party review, 18 Nov 2026).
 
-SIGNUP STATUS (8 Dec 2026): NOT verified live. No account has been
-created; the user must approve before any signup. The provider only runs
-when NINETEEN_API_KEY is set in the environment. Until then the template
-narrator is the default and the product is fully usable at $0.
+SIGNUP STATUS (8 Dec 2026): BLOCKED — site-side fault, do not retry.
+nineteen.ai has NO email signup: the account is a 16-digit
+"fingerprint" generated after a reCAPTCHA on nineteen.ai/start. On
+8 Dec 2026 the "Generate a fingerprint" button silently did nothing
+with a valid reCAPTCHA token — confirmed by the user's own ~15 clicks
+across three browser environments (device, cloud 1, cloud 2); the
+reCAPTCHA itself cleared successfully many times, including once with
+a full image-grid challenge. No account exists, no fingerprint was
+issued, no API key was created, and the email was never entered
+anywhere. The SN19 adapter is implemented but UNVERIFIED; the template
+narrator is the default and the track defaults to Track 2 unless SN19
+later verifies after the site is fixed. Retry the signup only if the
+site fixes it or the user says so.
 
 Optional BYO-key adapters (paid, never required): Chutes SN64 and Targon
 SN4. They exist so a user with their own key can swap the brain; the tool
